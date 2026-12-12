@@ -1,0 +1,9 @@
+version: "3.8"
+
+services:
+  telegraf_commerce:
+    build: .
+    container_name: telegraf_commerce
+    restart: unless-stopped
+    env_file:
+      - .env
